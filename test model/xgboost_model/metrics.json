@@ -1,0 +1,77 @@
+{
+  "name": "XGBoost",
+  "params": {
+    "objective": "reg:squarederror",
+    "enable_categorical": true,
+    "learning_rate": 0.05,
+    "max_depth": 9,
+    "n_estimators": 900,
+    "n_jobs": 4,
+    "random_state": 0,
+    "tree_method": "hist"
+  },
+  "grid": [
+    {
+      "params": {
+        "objective": "reg:squarederror",
+        "enable_categorical": true,
+        "learning_rate": 0.08,
+        "max_depth": 5,
+        "n_estimators": 650,
+        "n_jobs": 4,
+        "random_state": 0,
+        "tree_method": "hist"
+      },
+      "seconds": 11.54,
+      "mae": 16.817032858466202,
+      "rmse": 23.745481583951932,
+      "r2": 0.8078452398058851,
+      "mape": 18.247121967951863,
+      "n": 4437
+    },
+    {
+      "params": {
+        "objective": "reg:squarederror",
+        "enable_categorical": true,
+        "learning_rate": 0.08,
+        "max_depth": 7,
+        "n_estimators": 650,
+        "n_jobs": 4,
+        "random_state": 0,
+        "tree_method": "hist"
+      },
+      "seconds": 13.49,
+      "mae": 16.341012240752246,
+      "rmse": 23.231423617938386,
+      "r2": 0.8160749715574459,
+      "mape": 17.783828170078085,
+      "n": 4437
+    },
+    {
+      "params": {
+        "objective": "reg:squarederror",
+        "enable_categorical": true,
+        "learning_rate": 0.05,
+        "max_depth": 9,
+        "n_estimators": 900,
+        "n_jobs": 4,
+        "random_state": 0,
+        "tree_method": "hist"
+      },
+      "seconds": 19.96,
+      "mae": 16.06100150322629,
+      "rmse": 23.05967899423744,
+      "r2": 0.8187843511782168,
+      "mape": 17.567983153750454,
+      "n": 4437
+    }
+  ],
+  "val": {
+    "mae": 16.06100150322629,
+    "rmse": 23.05967899423744,
+    "r2": 0.8187843511782168,
+    "mape": 17.567983153750454,
+    "n": 4437
+  },
+  "model_file": "model.joblib"
+}

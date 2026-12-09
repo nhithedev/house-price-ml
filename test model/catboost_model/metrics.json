@@ -1,0 +1,109 @@
+{
+  "name": "CatBoost",
+  "params": {
+    "iterations": 1100,
+    "learning_rate": 0.05,
+    "depth": 10,
+    "loss_function": "RMSE",
+    "thread_count": 4,
+    "random_seed": 0,
+    "verbose": false,
+    "allow_writing_files": false,
+    "cat_features": [
+      "tinh",
+      "quan_key",
+      "phuong_key",
+      "phap_ly",
+      "noi_that",
+      "huong_nha"
+    ]
+  },
+  "grid": [
+    {
+      "params": {
+        "iterations": 900,
+        "learning_rate": 0.08,
+        "depth": 6,
+        "loss_function": "RMSE",
+        "thread_count": 4,
+        "random_seed": 0,
+        "verbose": false,
+        "allow_writing_files": false,
+        "cat_features": [
+          "tinh",
+          "quan_key",
+          "phuong_key",
+          "phap_ly",
+          "noi_that",
+          "huong_nha"
+        ]
+      },
+      "seconds": 32.04,
+      "mae": 16.406537613272313,
+      "rmse": 23.230326954029202,
+      "r2": 0.8160923358983647,
+      "mape": 17.695867153721455,
+      "n": 4437
+    },
+    {
+      "params": {
+        "iterations": 1000,
+        "learning_rate": 0.07,
+        "depth": 8,
+        "loss_function": "RMSE",
+        "thread_count": 4,
+        "random_seed": 0,
+        "verbose": false,
+        "allow_writing_files": false,
+        "cat_features": [
+          "tinh",
+          "quan_key",
+          "phuong_key",
+          "phap_ly",
+          "noi_that",
+          "huong_nha"
+        ]
+      },
+      "seconds": 55.61,
+      "mae": 16.10885217969304,
+      "rmse": 22.92059914895208,
+      "r2": 0.8209636911108108,
+      "mape": 17.358676647625547,
+      "n": 4437
+    },
+    {
+      "params": {
+        "iterations": 1100,
+        "learning_rate": 0.05,
+        "depth": 10,
+        "loss_function": "RMSE",
+        "thread_count": 4,
+        "random_seed": 0,
+        "verbose": false,
+        "allow_writing_files": false,
+        "cat_features": [
+          "tinh",
+          "quan_key",
+          "phuong_key",
+          "phap_ly",
+          "noi_that",
+          "huong_nha"
+        ]
+      },
+      "seconds": 119.3,
+      "mae": 16.015350980124506,
+      "rmse": 22.831377280162595,
+      "r2": 0.8223548295754767,
+      "mape": 17.2698820525738,
+      "n": 4437
+    }
+  ],
+  "val": {
+    "mae": 16.015350980124506,
+    "rmse": 22.831377280162595,
+    "r2": 0.8223548295754767,
+    "mape": 17.2698820525738,
+    "n": 4437
+  },
+  "model_file": "model.joblib"
+}

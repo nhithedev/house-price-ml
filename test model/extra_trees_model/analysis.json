@@ -1,0 +1,154 @@
+{
+  "name": "Extra Trees",
+  "split": "val",
+  "params": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_features": 0.65,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 180,
+    "n_jobs": 4,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "baseline": {
+    "mae": 15.925853073366271,
+    "rmse": 23.88490915726065,
+    "r2": 0.8055820446929998,
+    "mape": 17.299590582457718,
+    "n": 4437
+  },
+  "permutation_importance": [
+    {
+      "column": "quan_huyen",
+      "feature": "Quận/huyện",
+      "mae_increase": 17.6410720976931,
+      "std": 0.1868552470885721
+    },
+    {
+      "column": "tinh",
+      "feature": "Tỉnh/thành",
+      "mae_increase": 16.323755060250473,
+      "std": 0.15395961227376592
+    },
+    {
+      "column": "dien_tich",
+      "feature": "Diện tích",
+      "mae_increase": 13.354927954828522,
+      "std": 0.14391927290382175
+    },
+    {
+      "column": "so_tang",
+      "feature": "Số tầng",
+      "mae_increase": 5.963290146620983,
+      "std": 0.14050610496058621
+    },
+    {
+      "column": "phuong_xa",
+      "feature": "Phường/xã",
+      "mae_increase": 4.343509415438949,
+      "std": 0.06299131140041873
+    },
+    {
+      "column": "duong_vao",
+      "feature": "Đường vào",
+      "mae_increase": 0.9319371044015053,
+      "std": 0.07211211850661081
+    },
+    {
+      "column": "la_du_an",
+      "feature": "Thuộc dự án",
+      "mae_increase": 0.5955351137343531,
+      "std": 0.040511170164936425
+    },
+    {
+      "column": "so_phong_tam",
+      "feature": "Số phòng tắm",
+      "mae_increase": 0.4622526302593851,
+      "std": 0.0802625481582803
+    },
+    {
+      "column": "so_phong_ngu",
+      "feature": "Số phòng ngủ",
+      "mae_increase": 0.33189327827184234,
+      "std": 0.04941514165696927
+    },
+    {
+      "column": "phap_ly",
+      "feature": "Pháp lý",
+      "mae_increase": 0.30197771906253656,
+      "std": 0.034978826055587366
+    },
+    {
+      "column": "mat_tien",
+      "feature": "Mặt tiền",
+      "mae_increase": 0.2808094220034629,
+      "std": 0.03408731921983471
+    },
+    {
+      "column": "huong_nha",
+      "feature": "Hướng nhà",
+      "mae_increase": 0.18926018370555048,
+      "std": 0.04143910000170125
+    },
+    {
+      "column": "noi_that",
+      "feature": "Nội thất",
+      "mae_increase": 0.16168982717644304,
+      "std": 0.04556189280359994
+    }
+  ],
+  "ablation": [
+    {
+      "setting": "without_ward",
+      "removed_columns": [
+        "phuong_xa"
+      ],
+      "mae": 17.69240659063141,
+      "rmse": 25.97673477288866,
+      "r2": 0.7700368208459197,
+      "mape": 19.005676861051654,
+      "n": 4437,
+      "mae_change": 1.7665535172651392
+    },
+    {
+      "setting": "without_district_and_ward",
+      "removed_columns": [
+        "quan_huyen",
+        "phuong_xa"
+      ],
+      "mae": 23.704166948871162,
+      "rmse": 33.847273668190674,
+      "r2": 0.6095759435802548,
+      "mape": 25.55596159742082,
+      "n": 4437,
+      "mae_change": 7.778313875504891
+    },
+    {
+      "setting": "without_house_details",
+      "removed_columns": [
+        "mat_tien",
+        "duong_vao",
+        "so_tang",
+        "so_phong_ngu",
+        "so_phong_tam",
+        "phap_ly",
+        "noi_that",
+        "huong_nha",
+        "la_du_an"
+      ],
+      "mae": 20.511158692677782,
+      "rmse": 30.320968910166613,
+      "r2": 0.6866892228246851,
+      "mape": 22.68351580903374,
+      "n": 4437,
+      "mae_change": 4.5853056193115105
+    }
+  ]
+}
