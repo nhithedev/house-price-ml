@@ -1,0 +1,23 @@
+{
+  "train/val/test": [
+    20690,
+    4441,
+    4445
+  ],
+  "giao nhau theo (địa chỉ, diện tích) với train": {
+    "val": 0,
+    "test": 0
+  },
+  "giá/m² trung vị": [
+    103.1,
+    102.2,
+    104.7
+  ],
+  "tỷ lệ 5 tỉnh lớn nhất (test)": {
+    "Hồ Chí Minh": 0.393,
+    "Hà Nội": 0.35,
+    "Bình Dương": 0.054,
+    "Đà Nẵng": 0.047,
+    "Đồng Nai": 0.027
+  }
+}

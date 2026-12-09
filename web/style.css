@@ -10,7 +10,7 @@ h1{margin:0;font-size:1.6rem} h2{margin:0 0 14px;font-size:1.05rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
 label{display:block;font-size:.9rem;color:var(--muted);margin-bottom:14px}
 label b{color:var(--ink)}
-select,input[type=number]{display:block;width:100%;margin-top:4px;padding:9px 10px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
+select,input[type=number],input[type=text]{display:block;width:100%;margin-top:4px;padding:9px 10px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px}
 input[type=range]{width:100%;margin-top:8px;accent-color:var(--accent)}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 button{width:100%;padding:11px;font:inherit;font-weight:600;border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);cursor:pointer}
@@ -36,3 +36,14 @@ details{margin:2px 0 16px;border-top:1px solid var(--line);padding-top:12px}
 summary{cursor:pointer;font-size:.92rem;margin-bottom:12px}
 label.check{display:flex;align-items:center;gap:8px;margin-top:22px;color:var(--ink)}
 label.check input{width:auto;margin:0}
+input:disabled{opacity:.55}
+.model-pick{margin-bottom:16px}
+.cmp .range-total{margin-top:2px}
+.factors{margin:18px 0 0;padding:0;list-style:none;font-size:.88rem}
+.factors li{display:grid;grid-template-columns:150px 1fr 52px;align-items:center;gap:8px;margin:5px 0}
+.factors .f-bar{position:relative;height:8px;background:var(--bar);border-radius:4px}
+.factors .f-bar i{position:absolute;top:0;height:100%;border-radius:4px}
+.factors .pos{background:var(--accent)} .factors .neg{background:#d97706}
+.factors b{text-align:right}
+tr.in-use td{font-weight:600}
+td.hl{color:var(--accent)}
