@@ -17,6 +17,10 @@
     <form id="form" class="card" autocomplete="off">
       <h2>Thông tin căn nhà</h2>
 
+      <label class="model-pick">Mô hình dự đoán
+        <select id="model"></select>
+      </label>
+
       <label>Tỉnh / Thành phố
         <select id="tinh" required></select>
       </label>
@@ -29,6 +33,16 @@
           <select id="phuong"></select>
         </label>
       </div>
+
+      <div class="row">
+        <label>Tên đường <span class="muted small">(trong phường đã chọn)</span>
+          <input id="duong" type="text" list="dsDuong" placeholder="Chọn phường trước" disabled>
+        </label>
+        <label>Dự án <span class="muted small">(nếu thuộc dự án)</span>
+          <input id="duanTen" type="text" list="dsDuan" placeholder="Không thuộc dự án">
+        </label>
+      </div>
+      <datalist id="dsDuong"></datalist><datalist id="dsDuan"></datalist>
 
       <div class="row">
         <label>Diện tích (m²)
@@ -69,7 +83,7 @@
           <label>Hướng nhà
             <select id="huong"></select>
           </label>
-          <label class="check"><input id="duan" type="checkbox"> Nhà thuộc dự án</label>
+          <label class="check"><input id="laduan" type="checkbox"> Nhà thuộc dự án (không có trong danh sách)</label>
         </div>
       </details>
 
@@ -83,11 +97,14 @@
         <div class="big"><span id="rPrice">–</span> <small>triệu/m²</small></div>
         <div class="total">Tổng giá ước tính: <b id="rTotal">–</b> tỷ đồng</div>
         <div class="range muted" id="rRange"></div>
+        <div class="range muted range-total" id="rRangeTotal"></div>
         <div class="cmp">
           <div class="cmp-head"><span id="rBaseLabel">So với trung vị khu vực</span><b id="rDelta"></b></div>
           <div class="bar"><i id="barMark"></i></div>
           <div class="muted small" id="rBase"></div>
         </div>
+        <ul class="factors" id="rFactors" hidden></ul>
+        <div class="note" id="rKnown" hidden></div>
         <div class="note warn" id="rWarn" hidden></div>
         <p class="badge" id="rSource"></p>
       </div>
@@ -97,13 +114,14 @@
   <section class="card" id="models" hidden>
     <h2>So sánh mô hình <span class="muted small" id="modelsNote"></span></h2>
     <table>
-      <thead><tr><th>Mô hình</th><th>MAE</th><th>RMSE</th><th>R²</th><th>MAPE</th></tr></thead>
+      <thead><tr><th>Mô hình</th><th>MAE Train</th><th>MAE CV</th><th>MAE Test</th><th>RMSE Test</th><th>R² Test</th><th>MAPE Test</th></tr></thead>
       <tbody id="modelRows"></tbody>
     </table>
-    <p class="muted small">MAE và RMSE tính bằng triệu/m². MAPE là sai số tương đối trung bình.</p>
+    <p class="muted small">MAE và RMSE tính bằng triệu/m². MAPE là sai số tương đối trung bình. CV: 5 fold trên train+val.
+      Mô hình cây có MAE Train thấp hơn Test nhiều là bình thường; độ tin cậy dựa vào CV và Test (chưa từng dùng để chọn tham số).</p>
   </section>
 
-  <footer class="muted small">Nguồn dữ liệu: vietnam_housing_dataset.csv</footer>
+  <footer class="muted small">Dữ liệu tin đăng bất động sản (batdongsan). Khoảng dự đoán 80% là khoảng hiệu chuẩn trên sai số out-of-fold, không phải đảm bảo giá giao dịch.</footer>
 </main>
 <script src="app.js"></script>
 </body>
