@@ -1,0 +1,101 @@
+{
+  "name": "Extra Trees",
+  "params": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_features": 0.65,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "n_estimators": 180,
+    "n_jobs": 4,
+    "oob_score": false,
+    "random_state": 0,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "grid": [
+    {
+      "params": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_features": 0.65,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 180,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 0,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 106.18,
+      "mae": 15.925853073366271,
+      "rmse": 23.88490915726065,
+      "r2": 0.8055820446929998,
+      "mape": 17.299590582457718,
+      "n": 4437
+    },
+    {
+      "params": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_features": 0.65,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 2,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 180,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 0,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 112.53,
+      "mae": 16.01002816665154,
+      "rmse": 23.655613189996597,
+      "r2": 0.8092969654092783,
+      "mape": 17.35503807655173,
+      "n": 4437
+    },
+    {
+      "params": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_features": 0.65,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 4,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "n_estimators": 180,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 0,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "seconds": 110.64,
+      "mae": 16.444596182147023,
+      "rmse": 23.99589868176248,
+      "r2": 0.8037709855062262,
+      "mape": 17.87168877643609,
+      "n": 4437
+    }
+  ],
+  "val": {
+    "mae": 15.925853073366271,
+    "rmse": 23.88490915726065,
+    "r2": 0.8055820446929998,
+    "mape": 17.299590582457718,
+    "n": 4437
+  },
+  "model_file": "model.joblib"
+}
